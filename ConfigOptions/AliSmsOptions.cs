@@ -11,7 +11,7 @@ public class AliSmsOptions
     /// <summary>
     /// 是否启用真实短信发送（关闭时使用固定验证码 123457，便于联调）
     /// </summary>
-    public bool IsSmsEnable { get; set; }
+    public bool IsEnable { get; set; }
 
     /// <summary>
     /// 阿里云 AccessKeyId
