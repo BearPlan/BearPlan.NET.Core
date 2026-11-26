@@ -7,6 +7,7 @@ namespace BearPlan.Core.WebApp;
 /// </summary>
 public class LoginUserInfo
 {
+    public  long Id { get; set; }
     /// <summary>
     /// 用户ID
     /// </summary>
