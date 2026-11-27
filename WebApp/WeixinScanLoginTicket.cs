@@ -11,7 +11,7 @@ public class WeixinScanLoginTicket
     public long UserId { get; set; }
 
     /// <summary>
-    /// 登录平台（客户端类型字符串形式，对应 VersionEnum 的名称，如 Pc、UDhold）
+    /// 登录平台（客户端类型字符串形式，对应 VersionEnum 的名称，如 Pc等）
     /// </summary>
     public string ApiVersion { get; set; } = string.Empty;
 }

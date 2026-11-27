@@ -65,7 +65,7 @@ public class LoginUserInfo
     public string Version { get; set; }
 
         /// <summary>
-        /// 客户端类型（对应原 VersionEnum 的字符串形式，如 Pc、UDhold、Plugin 等）
+        /// 客户端类型（对应原 VersionEnum 的字符串形式，如 Pc 等）
         /// </summary>
         public string ApiVersion { get; set; }
 

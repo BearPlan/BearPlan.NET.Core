@@ -137,7 +137,7 @@ public class HttpUser : IHttpUser
     #region Api版本
 
     /// <summary>
-    /// 客户端类型（原 VersionEnum 的字符串形式，如 Pc、UDhold、Plugin 等）
+    /// 客户端类型（原 VersionEnum 的字符串形式，如 Pc等）
     /// </summary>
     public string ApiVersion
     {
